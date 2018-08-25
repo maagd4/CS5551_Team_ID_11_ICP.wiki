@@ -16,6 +16,17 @@ https://github.com/maagd4/CS5551_Team_ID_11_ICP/blob/master/WebStorm.JPG
 
 https://github.com/maagd4/CS5551_Team_ID_11_ICP/blob/master/AndroidStudio.jpg
 
+6- Brackets: Another IDE for web development, could be used for AngularJs and many other technologies 
+https://github.com/maagd4/CS5551_Team_ID_11_ICP/blob/master/Bracket.JPG
+
+7- Ionic : used to develop web based mobile applications
+https://github.com/maagd4/CS5551_Team_ID_11_ICP/blob/master/Ionic.JPG
+
+8- Node and NPM 
+
+https://github.com/maagd4/CS5551_Team_ID_11_ICP/blob/master/Ionic.JPG
+ 
+
 
 
 
