@@ -17,7 +17,13 @@ Less than 5 hours of forecast from Minneapolis, Minnesota. shows how thunderstor
 
 ![](https://github.com/maagd4/CS5551_Team_ID_11_ICP/blob/ICE-2/ICE-2/4Results.JPG)
 
- 
+
+The technologies used in this application described below: 
+
+* Angular: to leverage the MVC architecture. 
+* JQuery: For easy access and manipulation of the HTML elements
+* Online weather API: To get the weather information according to certain parameters. 
+* Bootstrap: For designing and managing the application layout and all the visual aspect of it. 
 
 
 
